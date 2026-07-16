@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PesenMakan - Aplikasi E-Commerce Makanan</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h2>PesenMakan</h2>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#cart">Keranjang</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Selamat Datang di PesenMakan</h1>
+            <p>
+                Pesan makanan favoritmu dengan cepat, mudah, dan praktis.
+            </p>
+
+            <a href="#menu" class="btn">
+                Lihat Menu
+            </a>
+        </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="menu-section" id="menu">
+
+        <h2>Daftar Menu</h2>
+
+        <div class="menu-container" id="menuContainer">
+
+            <!-- Menu akan dibuat otomatis oleh JavaScript -->
+
+        </div>
+
+    </section>
+
+    <!-- Keranjang -->
+    <section class="cart-section" id="cart">
+
+        <h2>Keranjang Belanja</h2>
+
+        <div id="cartItems">
+
+            <p>Keranjang masih kosong.</p>
+
+        </div>
+
+        <div class="total">
+
+            <h3 id="totalHarga">
+                Total : Rp0
+            </h3>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+
+            © 2026 PesenMakan | Rekayasa Perangkat Lunak
+
+        </p>
+
+    </footer>
+
+    <script src="assets/js/menu.js"></script>
+    <script src="assets/js/CartService.js"></script>
+    <script src="assets/js/script.js"></script>
+
+</body>
+</html>
